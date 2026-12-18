@@ -1,3 +1,4 @@
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&center=true&vCenter=true&width=500&lines=Web+developer+in+training;Application+security+enthusiast;Django+%7C+PHP+%7C+Docker)
 ### Hi, I'm Marie-Dominique 👋
 
 BTS SIO student (software development) in Paris, learning web development and application security.
